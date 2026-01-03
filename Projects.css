@@ -1,0 +1,51 @@
+.projects {
+  padding: 80px 10%;
+  background-color: #1c140d;
+}
+
+.projects h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #d6a25e;
+}
+
+.project-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  background: #2a1e16;
+  padding: 30px;
+  border-radius: 18px;
+  width: 300px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.project-card h3 {
+  color: #f5f5f4;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  opacity: 0.85;
+}
+
+.project-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 22px;
+  background: #d6a25e;
+  color: #1c140d;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.project-btn.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
