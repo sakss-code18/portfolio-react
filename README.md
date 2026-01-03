@@ -40,6 +40,9 @@ This portfolio showcases my journey as a frontend developer, highlighting my ski
 **Sakshi Rathod**  
 Frontend Developer | React Learner
 
+##  Live Demo 
+https://github.com/sakss-code18/portfolio-react/
+
 ---
 
  This project reflects my continuous learning and improvement in frontend development using React.
